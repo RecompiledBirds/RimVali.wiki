@@ -1,6 +1,6 @@
 **Disclaimer**: This is for RimVali, and while we have tried to remain lore friendly, this page **SHOULD NOT** be used as an "official" lore/stats source. For Avali lore, check out [The Avali Wiki](https://avali.fandom.com/wiki/The_Official_Avali_Wiki)
 
-##Variants
+## Variants
 
 RimVali features four avali variants, partly inspired by [FelisRandomis's post here.](https://twitter.com/FelisRandomis/status/1519375403076534273?s=20&t=ZB84enSsSI1v-vskTJxMjw)
 
